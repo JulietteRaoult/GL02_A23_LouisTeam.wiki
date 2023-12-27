@@ -10,7 +10,7 @@
 
 
  
-1. Obtention de la liste des salles
+1. Obtention de la liste des salles <br>
 Pour obtenir la liste des salles associé à un cours, il vous suffit de taper 1 pour choisir cette fonctionnalité et ensuite de taper le nom de votre cours. La liste des salles vous sera affiché si il en existe.
 
 ![Screenshot_20231227_112405](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/87605061/c76f6372-ddcc-4506-8aa8-8820063f2443)
