@@ -23,19 +23,19 @@ Pour obtenir la capacité d'accueil d'une salle, il vous suffit de taper 2 pour 
 ![Screenshot_20231227_113023](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/87605061/2e6514bc-7558-49aa-9fab-7fe52dfc05ec)
 
 
-3. Affichage des salles disponibles durant un créneau donné
+3. Affichage des salles disponibles durant un créneau donné <br><br>
 
 
-4. Obtention des salles disponibles durant un créneau donné
+4. Obtention des salles disponibles durant un créneau donné <br><br>
 
 
-5. Obtention d'un fichier iCalendar d'un enseignement entre 2 dates
+5. Obtention d'un fichier iCalendar d'un enseignement entre 2 dates <br><br>
 
 
-6. Réservation d'une salle
+6. Réservation d'une salle <br><br>
 
 
-7. Visualisation synthétique du taux d'occupation des salles
+7. Visualisation synthétique du taux d'occupation des salles <br><br>
 
 
-8. Affichage d'un classement des salles
+8. Affichage d'un classement des salles <br><br>
