@@ -1,5 +1,5 @@
 # Table des matières
-<ol>
+
 1. Obtention de la liste des salles
 2. Obtention de la capacité d'accueil d'une salle
 3. Affichage des salles disponibles durant un créneau donné
@@ -8,7 +8,7 @@
 6. Réservation d'une salle
 7. Visualisation synthétique du taux d'occupation des salles
 8. Affichage d'un classement des salles <br>
-</ol>
+
 
 
  
