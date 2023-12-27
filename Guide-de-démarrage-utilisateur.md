@@ -6,7 +6,7 @@
 5. Obtention d'un fichier iCalendar d'un enseignement entre 2 dates
 6. Réservation d'une salle
 7. Visualisation synthétique du taux d'occupation des salles
-8. Affichage d'un classement des salles
+8. Affichage d'un classement des salles <br>
 
 
  
