@@ -1,8 +1,8 @@
 # Table des matières
 > [I. Obtention de la liste des salles](#1) <br>
 > [II. Obtention de la capacité d'accueil d'une salle](#2) <br>
-> [III. Affichage des salles disponibles durant un créneau donné](#3) <br>
-> [IV. Obtention des salles disponibles durant un créneau donné](#4) <br>
+> [III. Affichage de la disponibilité d'une salle](#3) <br>
+> [IV. Affichage des salles disponibles durant un créneau donné](#4) <br>
 > [V. Obtention d'un fichier iCalendar d'un enseignement entre 2 dates](#5) <br>
 > [VI. Réservation d'une salle](#6) <br>
 > [VII. Visualisation synthétique du taux d'occupation des salles](#7) <br>
@@ -21,11 +21,16 @@ Pour obtenir la capacité d'accueil d'une salle, il vous suffit de taper 2 pour 
 ![Screenshot_20231227_113023](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/87605061/2e6514bc-7558-49aa-9fab-7fe52dfc05ec)
 
 
-# III. Affichage des salles disponibles durant un créneau donné <a name="3"/>
+# III. Affichage de la disponibilité d'une salle <a name="3"/>
+Pour obtenir la disponibilité d'une salle, il vous faut choisir l'option **3** dans le menu de démarrage.
+<img width="577" alt="Capture d’écran 2023-12-30 à 15 01 23" src="https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/94467435/583beaec-6f7b-4406-a6cd-bc56a11df61c">
 
+Une fois cela fait, il vous suffira de rentrer une salle valide, puis vous obtiendrez les disponibilités de cette dernière.
+<img width="1379" alt="Capture d’écran 2023-12-30 à 16 25 55" src="https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/94467435/cdc77833-19d4-43d1-acd8-1d09cfb06be1">
 
-# IV. Obtention des salles disponibles durant un créneau donné <a name="4"/>
-
+# IV. Affichage des salles disponibles durant un créneau donné <a name="4"/>
+Pour afficher les salles disponibles lors d'un créneau donné, il suffit d'abord de choisir l'option **4** dans le menu. Une fois cela fait, saisissez l'heure de début, l'heure de fin et le jour de la semaine ou vous chercher une salle. L'application vous retournera une liste de noms de salles disponibles.
+<img width="570" alt="Capture d’écran 2023-12-30 à 16 27 57" src="https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/94467435/e67308bc-241d-40a2-8080-0f4dcb38090f">
 
 # V. Obtention d'un fichier iCalendar d'un enseignement entre 2 dates <a name="5"/>
 
