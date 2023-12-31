@@ -56,3 +56,7 @@ Un fichier "result.svg" sera créé dans le dossier GL02_A23_LouisTeam et contie
 
 
 # VIII. Affichage d'un classement des salles <a name="8"/>
+Pour obtenir le classement des salles en fonction du nombre de place, il suffit d'abord de choisir l'option **8** dans le menu. <br>
+![image](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/150269229/c4da0cf1-f292-4a55-9a96-b4fec55a4f08) <br>
+Vous recevrez alors le classement : <br>
+![image](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/150269229/3a883b36-55cf-4fd4-a97f-1446fcfd8b6c) <br>
