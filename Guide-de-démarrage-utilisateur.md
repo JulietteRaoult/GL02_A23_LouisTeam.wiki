@@ -39,6 +39,12 @@ Une fois cela fait, saisissez le jour de début, le jour de fin pour le fichier 
 ![image](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/99265669/b0461ba1-6c2c-417e-be1d-ac3af831b069)
 
 # VI. Réservation d'une salle <a name="6"/>
+Pour réserver une salle, il suffit d'abord de choisir l'option **6** dans le menu.
+![image](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/150269229/198fe7c2-d5c6-41db-a791-9ffbfe0e2604) 
+Rentrez par la suite la salle à réserver, les horaires et la date de réservation : 
+![image](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/150269229/de795735-8ef1-4e48-9de5-5d89cad18dd1)
+Vous recevrez alors un message confirmant la réservation à l'horaire demandé.
+![image](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/150269229/6ca61553-c115-4bef-b001-5b85e2e210fe)
 
 
 # VII. Visualisation synthétique du taux d'occupation des salles <a name="7"/>
