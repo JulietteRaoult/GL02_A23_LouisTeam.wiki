@@ -29,11 +29,13 @@ Une fois cela fait, il vous suffira de rentrer une salle valide, puis vous obtie
 <img width="1379" alt="Capture d’écran 2023-12-30 à 16 25 55" src="https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/94467435/cdc77833-19d4-43d1-acd8-1d09cfb06be1">
 
 # IV. Affichage des salles disponibles durant un créneau donné <a name="4"/>
-Pour afficher les salles disponibles lors d'un créneau donné, il suffit d'abord de choisir l'option **4** dans le menu. Une fois cela fait, saisissez l'heure de début, l'heure de fin et le jour de la semaine ou vous chercher une salle. L'application vous retournera une liste de noms de salles disponibles.
+Pour afficher les salles disponibles lors d'un créneau donné, il suffit d'abord de choisir l'option **4** dans le menu. Une fois cela fait, saisissez l'heure de début, l'heure de fin et le jour de la semaine où vous chercher une salle. L'application vous retournera une liste de noms de salles disponibles.
 <img width="570" alt="Capture d’écran 2023-12-30 à 16 27 57" src="https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/94467435/e67308bc-241d-40a2-8080-0f4dcb38090f">
 
 # V. Obtention d'un fichier iCalendar d'un enseignement entre 2 dates <a name="5"/>
+Pour obtenir un fichier iCalendar d'un enseignement entre deux dates, il suffit d'abord de choisir l'option **5** dans le menu. 
 
+Une fois cela fait, saisissez le jour de début, le jour de fin pour le fichier iCalendar. Ensuite, renseignez les noms des cours suivis, séparés à chaque fois d'une espace. Un fichier iCalendar nommé "jourdebut_jourfin_planning.ics" sera alors créé et placé dans le dossier GL02_A23_LouisTeam
 
 # VI. Réservation d'une salle <a name="6"/>
 
