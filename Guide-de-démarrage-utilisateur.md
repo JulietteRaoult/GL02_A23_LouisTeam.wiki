@@ -34,8 +34,8 @@ Pour afficher les salles disponibles lors d'un créneau donné, il suffit d'abor
 
 # V. Obtention d'un fichier iCalendar d'un enseignement entre 2 dates <a name="5"/>
 Pour obtenir un fichier iCalendar d'un enseignement entre deux dates, il suffit d'abord de choisir l'option **5** dans le menu. 
-
 Une fois cela fait, saisissez le jour de début, le jour de fin pour le fichier iCalendar. Ensuite, renseignez les noms des cours suivis, séparés à chaque fois d'une espace. Un fichier iCalendar nommé "jourdebut_jourfin_planning.ics" sera alors créé et placé dans le dossier GL02_A23_LouisTeam
+![image](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/99265669/b0461ba1-6c2c-417e-be1d-ac3af831b069)
 
 # VI. Réservation d'une salle <a name="6"/>
 
