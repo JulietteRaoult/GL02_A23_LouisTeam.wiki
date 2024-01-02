@@ -7,4 +7,4 @@ Enfin, il y a les fichiers cour.js et creneau.js qui représente les objets cré
 
 ## Pistes d'évolutions à moyen terme
 
-Les principales évolutions 
+Les principales évolutions seraient de séparer les différentes fonctionnalités dans différents modules afin que le code soit plus structuré et lisible.
