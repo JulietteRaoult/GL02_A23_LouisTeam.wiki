@@ -1,3 +1,3 @@
-Organisation du programme
+## Organisation du programme
 
-Pistes d'évolutions à moyen terme
+## Pistes d'évolutions à moyen terme
