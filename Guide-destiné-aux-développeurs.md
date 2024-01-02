@@ -1,1 +1,3 @@
-guide destiné aux développeurs
+Organisation du programme
+
+Pistes d'évolutions à moyen terme
