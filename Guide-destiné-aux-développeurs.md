@@ -1,7 +1,9 @@
-### Table des matières
+# Table des matières
+> [I. Architecture Existante](#1) <br>
+> [II. Organisation du Programme](#2) <br>
+> [III. Pistes d'évolutions à moyen terme](#3) <br>
 
-
-# I. Architecture Existante
+# I. Architecture Existante <a name="1"/>
 
 Voici un diagramme expliquant l'architecture existante de l'application.
 
@@ -25,7 +27,7 @@ app/
 
 
 
-# II. Organisation du Programme
+# II. Organisation du Programme <a name="2"/>
 
 **`main.js`:**
 * Contient toutes les fonctionnalité codé chacune dans différentes fonctions. (8 fonctions)
@@ -45,7 +47,7 @@ app/
 * Détaille le créneau d'un cours, une fois transformer en objet JavaScript.
 * On peut noter qu'un `créneau` possède un nom, un type, une capacité, des données sur la date (jour, heure début, heure de fin), un index et enfin une salle.
 
-# III. Pistes d'évolutions à moyen terme
+# III. Pistes d'évolutions à moyen terme <a name="3"/>
 
 1. **Refonte de la structure de l'application** <br>
 Séparer les différentes fonctionnalités dans différents modules. Ces modules seraient ensuite importer dans le main.js pour utiliser chacune de ces fonctionnalités en fonction du choix de l'utilisateur. Ces modifications permettrons d'avoir un code plus structuré et lisible. Il facilitera aussi la maintenance et la capacité de l'application de s'agrandir.
