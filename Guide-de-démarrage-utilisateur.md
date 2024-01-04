@@ -62,8 +62,8 @@ Vous recevrez alors le classement : <br>
 ![image](https://github.com/JulietteRaoult/GL02_A23_LouisTeam/assets/150269229/3a883b36-55cf-4fd4-a97f-1446fcfd8b6c) <br>
 
 # IX. Informations supplémentaires <a name="9">
- Voici une liste des cours et des salles qui pourraient s'avérer utiles lors d'une recherche : <br>
-Cours :<br>
+ Voici une liste des cours et des salles qui pourraient s'avérer utiles lors d'une recherche : <br><br>
+Cours :<br><br>
 •	AP03
 •	BI01
 •	BI02
@@ -213,7 +213,7 @@ Cours :<br>
 •	RE16
 •	RM02
 •	RO02
-<br>
+<br><br>
 Salles :<br>
 •	M207
 •	S102
