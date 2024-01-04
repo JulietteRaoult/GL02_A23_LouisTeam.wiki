@@ -1,3 +1,6 @@
+### Table des matières
+
+
 # I. Architecture Existante
 
 Voici un diagramme expliquant l'architecture existante de l'application.
@@ -42,7 +45,7 @@ app/
 * Détaille le créneau d'un cours, une fois transformer en objet JavaScript.
 * On peut noter qu'un `créneau` possède un nom, un type, une capacité, des données sur la date (jour, heure début, heure de fin), un index et enfin une salle.
 
-## Pistes d'évolutions à moyen terme
+# III. Pistes d'évolutions à moyen terme
 
 1. **Refonte de la structure de l'application** <br>
 Séparer les différentes fonctionnalités dans différents modules. Ces modules seraient ensuite importer dans le main.js pour utiliser chacune de ces fonctionnalités en fonction du choix de l'utilisateur. Ces modifications permettrons d'avoir un code plus structuré et lisible. Il facilitera aussi la maintenance et la capacité de l'application de s'agrandir.
